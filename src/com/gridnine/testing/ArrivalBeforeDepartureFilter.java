@@ -1,5 +1,6 @@
 package com.gridnine.testing;
 
+
 public class ArrivalBeforeDepartureFilter implements FlightFilter {
     @Override
     public boolean test(Flight flight) {
